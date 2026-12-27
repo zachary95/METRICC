@@ -242,6 +242,16 @@ Then add to `C:\Users\YourName\.claude\settings.json`:
 
 ---
 
+### Use it in pi
+
+`metricc-pi-footer.ts` shows the same status bar as the footer of the [pi](https://github.com/earendil-works/pi) coding agent. Keep it next to `metricc-cc-statusbar.mjs` and load it with:
+
+```bash
+pi -e /path/to/METRICC/metricc-pi-footer.ts
+```
+
+It reads the same `~/.claude/hud/config.jsonc`. Session, Changes, API Time, agents and todos are not filled in under pi yet.
+
 ## ![](docs/images/icon-20px-gear-six-sky-500-regular-config.png) Configuration
 
 Edit `~/.claude/hud/config.jsonc` to toggle any stat on or off:
