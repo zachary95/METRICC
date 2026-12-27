@@ -91,6 +91,7 @@ export default function (pi: ExtensionAPI) {
           const statuses = [...footerData.getExtensionStatuses().values()];
           const footerLines = [...lines];
           if (statuses.length > 0) footerLines.push(statuses.join("  "));
+          footerLines.push(""); // Keeps the bar off the bottom edge of the terminal.
           return footerLines.map((line) => truncateToWidth(line, width));
         },
       };
